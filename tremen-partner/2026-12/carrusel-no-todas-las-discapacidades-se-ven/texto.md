@@ -1,6 +1,6 @@
-# Carrusel – No todas las discapacidades se ven (lunes 7 dic 2026)
+# Carrusel – No todas las discapacidades se ven (martes 8 dic 2026)
 
-Estado: texto aprobado por Paula Sepúlveda (7 dic 2026); diseño en revisión. Gamma: https://gamma.app/docs/i6s2wggor9xhvdx
+Estado: texto y diseño aprobados por Paula Sepúlveda (7 dic 2026).
 
 ## Texto del post
 Hay discapacidades que no se ven, y justamente por eso muchas veces no se consideran. 👀

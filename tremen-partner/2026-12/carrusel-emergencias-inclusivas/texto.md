@@ -1,6 +1,6 @@
 # Carrusel – ¿Tu plan de evacuación incluye a todas las personas? (viernes 11 dic 2026)
 
-Estado: texto y diseño pendientes de aprobación de Paula. Gamma: https://gamma.app/docs/xi5ljh142ay582p
+Estado: texto y diseño aprobados por Paula Sepúlveda (7 dic 2026).
 
 ## Texto del post
 Cuando suena la alarma, ¿todas las personas de tu equipo pueden salir a tiempo? 🚨
