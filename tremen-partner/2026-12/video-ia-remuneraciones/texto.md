@@ -2,7 +2,7 @@
 
 Estado: guion y video aprobados por Paula Sepúlveda (7 dic 2026).
 Voz: clon "Voz Paula 2 Tremen" (ElevenLabs, eleven_v4) a 1,10×. Avatar: HeyGen photo avatar "Paula – Tremen Partner".
-Versiones: video-ia-linkedin-1x1.mp4 (LinkedIn, cuadrado) · video-ia-linkedin-4x5.mp4 (alternativa) · video-ia-tiktok-reels-9x16.mp4 (TikTok / Reels / Facebook).
+Versiones: video-ia-linkedin-16x9.mp4 (LinkedIn horizontal, avatar en oficina) · video-ia-linkedin-1x1.mp4 · video-ia-linkedin-4x5.mp4 · video-ia-tiktok-reels-9x16.mp4 (TikTok / Reels / Facebook).
 Contenido verificado contra el curso (lecciones 1.4, 2.2, 2.3, 3.2, 4.2). Escenas con datos ficticios.
 
 ## LinkedIn
