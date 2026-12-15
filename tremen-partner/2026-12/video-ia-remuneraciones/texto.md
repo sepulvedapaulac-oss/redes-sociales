@@ -13,7 +13,7 @@ La IA puede ayudarte en tareas concretas:
 ✅ Responder las consultas frecuentes de los trabajadores
 ✅ Armar fórmulas de Excel paso a paso
 
-Pero hay una regla que no se negocia: nunca subas RUT ni sueldos reales. Seudonimiza los datos y usa solo herramientas autorizadas por tu empresa 🔒
+Pero hay una regla que no se negocia: nunca subas RUT ni sueldos reales. Trabaja con datos ficticios y usa solo herramientas autorizadas por tu empresa 🔒
 
 Lo vemos en detalle en nuestro curso 100% online IA aplicada a la Gestión de Remuneraciones 👉 tremenpartner.com/curso/ia-gestion-remuneraciones/
 
